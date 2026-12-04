@@ -37,7 +37,7 @@ ran:
 
 ## History
 
-All four were written in July 2013 as university exercises and lived in separate repositories:
+All four are 2013 university exercises, first committed in July 2013 to separate repositories:
 `MVC_Java`, `text_game`, `mensajes_v2` (this repository, renamed) and `Google_API_test`. They were
 merged here with their full commit history.
 
